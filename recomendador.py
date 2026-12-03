@@ -1,4 +1,3 @@
-
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -107,3 +106,4 @@ plt.tight_layout()
 plt.show()
 
 print("Alexander Salazar 0139")
+
